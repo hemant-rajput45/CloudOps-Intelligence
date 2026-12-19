@@ -1,0 +1,31 @@
+{
+  "name": "cloudops-intelligence",
+  "version": "1.0.0",
+  "description": "Infrastructure monitoring and incident management dashboard",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "server": "node server/index.js",
+    "start": "node server/index.js",
+    "build": "vite build",
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "http://localhost:26831/hemant-rajput45/CloudOps-Intelligence"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "express": "^5.3.0",
+    "mongoose": "^9.13.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.4"
+  }
+}
